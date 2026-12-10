@@ -1,0 +1,85 @@
+<!--
+  SQLcl / SQL Developer "Advanced Format" settings - default values.
+  Use with:  sqlcl_format.sh -r sqlcl_format_default.xml <files>
+  Only change what you need; any option left out keeps its built-in default.
+  https://www.radapex.com/post/sqlcl-formatting-cheat-sheet/
+-->
+<options>
+   <!-- ===== Case ===== -->
+   <!-- Keywords: oracle.dbtools.app.Format.Case.UPPER | lower | InitCap | NoCaseChange -->
+   <kwCase>oracle.dbtools.app.Format.Case.UPPER</kwCase>
+   <!-- Identifiers (table, column, variable names): same values as kwCase -->
+   <idCase>oracle.dbtools.app.Format.Case.NoCaseChange</idCase>
+   <!-- true = only change case, don't re-indent or re-wrap anything -->
+   <adjustCaseOnly>false</adjustCaseOnly>
+
+   <!-- ===== Indentation and line length ===== -->
+   <!-- Spaces per indent level -->
+   <identSpaces>2</identSpaces>
+   <!-- true = indent with tabs instead of spaces -->
+   <useTab>false</useTab>
+   <!-- Wrap lines longer than this -->
+   <maxCharLineSize>120</maxCharLineSize>
+   <!-- Minimum statement size (in lines) before it gets formatted -->
+   <formatThreshold>1</formatThreshold>
+
+   <!-- ===== Line breaks ===== -->
+   <!-- Commas in lists: oracle.dbtools.app.Format.Breaks.Before | After | None -->
+   <breaksComma>oracle.dbtools.app.Format.Breaks.After</breaksComma>
+   <!-- How many list items per line when breaking on commas -->
+   <commasPerLine>2</commasPerLine>
+   <!-- AND / OR: Before | After | None -->
+   <breaksAroundLogicalConjunctions>oracle.dbtools.app.Format.Breaks.Before</breaksAroundLogicalConjunctions>
+   <!-- || concatenation: Before | After | None -->
+   <breaksConcat>oracle.dbtools.app.Format.Breaks.None</breaksConcat>
+   <!-- Line break right after SELECT / FROM / WHERE keywords -->
+   <breaksAfterSelect>false</breaksAfterSelect>
+   <!-- Put each procedure/function argument on its own line -->
+   <breaksProcArgs>true</breaksProcArgs>
+   <!-- Line break before ANSI JOIN clauses -->
+   <breakAnsiiJoin>true</breakAnsiiJoin>
+   <!-- Line break before subqueries -->
+   <breakOnSubqueries>false</breakOnSubqueries>
+   <!-- Line break inside parenthesized conditions -->
+   <breakParenCondition>true</breakParenCondition>
+   <!-- Blank lines after statements: oracle.dbtools.app.Format.BreaksX2.X1 | X2 | Keep -->
+   <extraLinesAfterSignificantStatements>oracle.dbtools.app.Format.BreaksX1.Keep</extraLinesAfterSignificantStatements>
+
+   <!-- ===== Alignment ===== -->
+   <!-- Align := in assignments -->
+   <alignAssignments>true</alignAssignments>
+   <!-- Align = in conditions -->
+   <alignEquality>true</alignEquality>
+   <!-- Align => in named arguments -->
+   <alignNamedArgs>true</alignNamedArgs>
+   <!-- Align data types in declarations -->
+   <alignTypeDecl>true</alignTypeDecl>
+   <!-- Align table and column aliases -->
+   <alignTabColAliases>true</alignTabColAliases>
+   <!-- Right-align keywords (SELECT, FROM, WHERE ...) -->
+   <alignRight>true</alignRight>
+
+   <!-- ===== Spaces ===== -->
+   <spaceAroundOperators>true</spaceAroundOperators>
+   <spaceAfterCommas>true</spaceAfterCommas>
+   <!-- Spaces around ( ): oracle.dbtools.app.Format.Space.Default -->
+   <spaceAroundBrackets>oracle.dbtools.app.Format.Space.Default</spaceAroundBrackets>
+
+   <!-- ===== Control flow and comments ===== -->
+   <!-- IF / LOOP / CASE layout -->
+   <flowControl>oracle.dbtools.app.Format.FlowControl.IndentedActions</flowControl>
+   <!-- Single-line comments: oracle.dbtools.app.Format.InlineComments.CommentsUnchanged -->
+   <singleLineComments>oracle.dbtools.app.Format.InlineComments.CommentsUnchanged</singleLineComments>
+   <forceLinebreaksBeforeComment>false</forceLinebreaksBeforeComment>
+
+   <!-- ===== Custom (Arbori) program ===== -->
+   <!-- "default" = built-in program; or a path/URL to your own .arbori file -->
+   <formatProgramURL></formatProgramURL>
+
+   <!-- ===== Newer options (recent SQL Developer / SQLcl versions) ===== -->
+   <!-- Format even if the code has syntax errors -->
+   <formatWhenSyntaxError>false</formatWhenSyntaxError>
+   <!-- Keep "double-quoted" identifiers as written -->
+   <keepQuotedIdentifiers>true</keepQuotedIdentifiers>
+
+</options>

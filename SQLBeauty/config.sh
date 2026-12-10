@@ -43,7 +43,7 @@ if [ ! -d "$scriptpath/beauty" ]; then
   cd "$scriptpath/beauty/standalone"
 
   SQLCL_LIB="$scriptpath/sqlcl/sqlcl/lib"
-  VER=23.4.0
+  SQLCL_VER=23.4.0
 
   # groupId:artifactId:file in SQLcl lib
   DEPS=(
@@ -66,7 +66,7 @@ if [ ! -d "$scriptpath/beauty" ]; then
       -Dfile="$SQLCL_LIB/$file" \
       -DgroupId="$gid" \
       -DartifactId="$aid" \
-      -Dversion="$VER" \
+      -Dversion="$SQLCL_VER" \
       -Dpackaging=jar
   done
   # [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:testCompile (default-testCompile) on project tvdformat
